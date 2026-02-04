@@ -9,5 +9,5 @@
 **Title**: string (1024)  
 **Source**: string (255)  
 **Image**: string (512)  
-**Created**: datetime  
+**Created**: datetime | current_timestamp()  
 **Status**: enum('Published', 'New')
