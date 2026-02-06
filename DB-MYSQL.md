@@ -1,6 +1,7 @@
 ### Sources:
 **Id**: number | unique  
 **Title**: string (255)  
+**Key**: string (255)  
 **Link**: string (512)  
 **Created**: datetime | current_timestamp()  
 **Status**: enum('Active', 'Stopped', 'New')
