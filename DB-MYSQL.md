@@ -17,14 +17,15 @@
 ***
 
 ### SQL Query
-CREATE TABLE sources (
-    Id INT NOT NULL AUTO_INCREMENT,  
-    Title VARCHAR(255) NOT NULL,
-    Key VARCHAR(255);
-    Link VARCHAR(512) NOT NULL,  
-    Status ENUM('Active', 'Stopped', 'New') NOT NULL DEFAULT 'New',  
-    Created DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,  
-    PRIMARY KEY (Id)  
+CREATE TABLE `sources` (
+  `Id` INT(11) NOT NULL AUTO_INCREMENT,
+  `Title` VARCHAR(255) NOT NULL,
+  `Link` VARCHAR(512) NOT NULL,
+  `Status` ENUM('Active', 'Stopped', 'New') NOT NULL DEFAULT 'New',
+  `Created` DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  `key` VARCHAR(255) NULL DEFAULT NULL,
+  PRIMARY KEY (`Id`),
+  UNIQUE KEY `uniq_sources_key` (`key`)
 );
 
 CREATE TABLE articles (
