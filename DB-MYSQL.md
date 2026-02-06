@@ -19,7 +19,8 @@
 ### SQL Query
 CREATE TABLE sources (
     Id INT NOT NULL AUTO_INCREMENT,  
-    Title VARCHAR(255) NOT NULL,  
+    Title VARCHAR(255) NOT NULL,
+    Key VARCHAR(255);
     Link VARCHAR(512) NOT NULL,  
     Status ENUM('Active', 'Stopped', 'New') NOT NULL DEFAULT 'New',  
     Created DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,  
