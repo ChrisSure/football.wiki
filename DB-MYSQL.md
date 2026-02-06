@@ -34,3 +34,13 @@ CREATE TABLE articles (
     Status ENUM('Published', 'New') NOT NULL DEFAULT 'New',
     PRIMARY KEY (Id)
 );
+
+***
+
+### Connection:
+PORT=3000
+DB_HOST=51.89.14.91
+DB_PORT=3306
+DB_USER=teddy
+DB_PASSWORD=Messi911
+DB_NAME=football
