@@ -1,18 +1,18 @@
 ### Sources:
-**Id**: number | unique  
-**Title**: string (255)  
-**Key**: string (255)  
-**Link**: string (512)  
-**Created**: datetime | current_timestamp()  
-**Status**: enum('Active', 'Stopped', 'New')
+**id**: number | unique  
+**title**: string (255)  
+**key**: string (255)  
+**link**: string (512)  
+**created**: datetime | current_timestamp()  
+**status**: enum('Active', 'Stopped', 'New')
 
 ### Articles:
-**Id**: number | unique  
-**Title**: string (1024)  
-**Source**: string (255)  
-**Image**: string (512)  
-**Created**: datetime | current_timestamp()  
-**Status**: enum('Published', 'New')
+**id**: number | unique  
+**title**: string (1024)  
+**source**: string (255)  
+**image**: string (512)  
+**created**: datetime | current_timestamp()  
+**status**: enum('Published', 'New')
 
 ***
 
