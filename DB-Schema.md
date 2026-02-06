@@ -13,6 +13,8 @@
 **Created**: datetime | current_timestamp()  
 **Status**: enum('Published', 'New')
 
+***
+
 ### SQL Query
 CREATE TABLE sources (
     Id INT NOT NULL AUTO_INCREMENT,
