@@ -3,6 +3,7 @@
    * types
    * enums
    * providers
+   * repositories
 * modules
   * constants
   * types
