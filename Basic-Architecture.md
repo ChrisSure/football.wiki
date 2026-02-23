@@ -1,7 +1,13 @@
 * core
+   * constants
+   * types
+   * enums
+   * providers
 * modules
+  * constants
   * types
   * enums
   * services
   * module.ts
 * starters
+  * starter.ts
