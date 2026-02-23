@@ -1,1 +1,1 @@
-![My chart](https://drive.google.com/file/d/1-DofpFAzF62ZRPqoQNjLej2khhgLGcX_/view?usp=sharing)
+![My chart](https://drive.google.com/uc?export=view&id=1-DofpFAzF62ZRPqoQNjLej2khhgLGcX_)
